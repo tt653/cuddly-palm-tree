@@ -1,0 +1,33 @@
+# 数据文件（体积大，不入库）
+data/*.csv
+data/*.xlsx
+data/*.zip
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 报告输出
+reports/*.png
+reports/*.pdf
+.~*
